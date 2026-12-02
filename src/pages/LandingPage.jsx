@@ -91,6 +91,7 @@ export default function LandingPage({ enterApp }) {
             type="button"
             className="landing-icon-btn"
             title="Notifications"
+            aria-label="Notifications"
             onClick={() => enterApp("track")}
           >
             <span className="material-symbols-outlined">notifications</span>

@@ -264,6 +264,13 @@ button, input, select, textarea {
   gap: 16px;
 }
 
+/* small phones: logo + badge + actions don't fit in one row */
+@media (max-width: 480px) {
+  .landing-header { padding-inline: 16px; }
+  .landing-logo-badge { display: none; }
+  .landing-header-actions { gap: 8px; }
+}
+
 .landing-icon-btn {
   border: none;
   background: none;
